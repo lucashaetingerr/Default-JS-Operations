@@ -1,0 +1,25 @@
+{
+  "name": "sistema-controle-estoque",
+  "version": "1.0.0",
+  "description": "Sistema de controle de estoque em memória com persistência em arquivo JSON",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "dev": "node main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "estoque",
+    "controle",
+    "inventario",
+    "produtos",
+    "gerenciamento"
+  ],
+  "author": "Sistema de Controle de Estoque",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+} 
